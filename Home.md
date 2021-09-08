@@ -1,4 +1,4 @@
-# Welcome to the cadence wiki!
+# Welcome to the _CADENCE_ wiki!
 
 ## Please place your "deep dives" on separate pages here 
 copy-paste the wordx./googleDoc pages you've generated, and we'll use this Wiki as a reference.
