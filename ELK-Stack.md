@@ -1,5 +1,6 @@
 `Di Girolamo, Michael; 2021-09-07 Tuesday`
 
+# Initial Research
 ### High-Level ELK Stack Notes
 * ELK is an acronym for 3 open-source projects
 > * Elasticsearch
