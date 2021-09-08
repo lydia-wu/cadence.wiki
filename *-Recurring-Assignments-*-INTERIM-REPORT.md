@@ -1,3 +1,5 @@
+`Wu, Lydia; 2021-09-08 Wednesday`
+
 **RECURRING** DUE: Monday, 10AM
 
 > **details of recurring functions** \
