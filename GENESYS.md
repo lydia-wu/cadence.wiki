@@ -2,9 +2,9 @@
 **Derived from the Teams chat with Prof Long**
 
 * Project Information sheet must be filled out/completed
-> a. Client info 
-> b. Description/summary of project 
-> c. Etc.
+> a. Client info  
+> b. Description/summary of project  
+> c. Etc. 
 * Need to fill out the Wasson domains
 > a. Successfully classifying elements to their corresponding domains
 > b. Using proper naming/numbering convention
