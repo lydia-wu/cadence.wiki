@@ -24,8 +24,10 @@
 * DG 1&2 -- Requirements Domain (Start with defining requirements)
 > a. Stakeholder requirements (looking outward – how the system is going to be used)  
 > > i. DG 1 – definition of stakeholder requirements  
+
 > b. System requirements (looking inward – what are the specifications that need to be met)  
 > > i. DG 2 – System requirements definition record   
+
 > c. Requirements diagrams    
 > d. Exporting requirement data using excel connector   
 * DG 3 – Operational Domain
