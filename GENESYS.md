@@ -6,16 +6,16 @@
 > b. Description/summary of project  
 > c. Etc. 
 * Need to fill out the Wasson domains
-> a. Successfully classifying elements to their corresponding domains
-> b. Using proper naming/numbering convention
-•	Every time we receive or create a document for this project it needs to be documented in GENESYS
-a.	There is a document section in GENESYS under Systems Engineering
-•	Any changes to previously approved Decision Gates need to be documented in the Change Request Package section
-•	Required to do Risk Management
-a.	Concern section in GENESYS
-b.	Any questions should be documented here
-c.	Concern could turn into a risk (may exceed budget, may miss hard deadline, etc)
-i.	Documented in the risk section in GENESYS
+> a. Successfully classifying elements to their corresponding domains   
+> b. Using proper naming/numbering convention  
+* Every time we receive or create a document for this project it needs to be documented in GENESYS
+> a. There is a document section in GENESYS under Systems Engineering
+* Any changes to previously approved Decision Gates need to be documented in the Change Request Package section
+* Required to do Risk Management
+> a. Concern section in GENESYS  
+> b. Any questions should be documented here  
+> c. Concern could turn into a risk (may exceed budget, may miss hard deadline, etc)
+> > i.	Documented in the risk section in GENESYS
 •	Should be able to export all fields from GENESYS into Excel using the Excel Connector
 
 A GENESYS file is required for every Decision Gate (DG)
