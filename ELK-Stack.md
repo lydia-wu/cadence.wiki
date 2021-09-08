@@ -30,3 +30,9 @@
 > * Log files/metrics/network packets/Windows events/audit data/cloud data/etc.  
 * Each Beat has the task of gathering data and shipping it Elasticsearch  
 > * Shipped data fits the Elastic Common Schema (ECS)  
+
+![ELK stack break down](https://dytvr9ot2sszz.cloudfront.net/wp-content/uploads/2021/04/Group-1207.jpg)
+
+Helpful Links
+* [https://www.instaclustr.com/elk-stack/](https://www.instaclustr.com/elk-stack/) (short summary)
+* [https://logz.io/learn/complete-guide-elk-stack/](https://logz.io/learn/complete-guide-elk-stack/) (longer explanation)
