@@ -22,7 +22,7 @@
 * Provides multiple software, connector, and services - Power BI desktop, Power BI service based on Saas, and mobile Power BI apps available for different platforms
 
 ## Parts of Power BI
- ![Parts of Power BI](https://www.google.com/imgres?imgurl=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fpower-bi%2Ffundamentals%2Fmedia%2Fpower-bi-overview%2Fpower-bi-overview-blocks.png&imgrefurl=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fpower-bi%2Ffundamentals%2Fpower-bi-overview&tbnid=fz4NE_gxM1O4TM&vet=12ahUKEwjknuTpzu_yAhX3LVkFHUXbAbgQMygAegUIARCtAQ..i&docid=9BxjbcfaovLzWM&w=1200&h=600&q=does%20power%20bi%20do&hl=en&ved=2ahUKEwjknuTpzu_yAhX3LVkFHUXbAbgQMygAegUIARCtAQ)
+ ![Parts of Power BI](https://docs.microsoft.com/en-us/power-bi/fundamentals/media/power-bi-overview/power-bi-overview-blocks.png)
 
 * Power BI consists of:
   * A Windows desktop application called **Power BI Desktop**
@@ -36,14 +36,14 @@
 * Different platforms to help create and share data insights
 
 ## Power BI Architecture
-[PowerBI Arch.](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.hebergementwebs.com%2Fimage%2Ffe%2Fresize-fe1728dbde52eb2a41a00f2a6c0eab7d.webp%2Fpower-bi---%25E6%259E%25B6%25E6%259E%2584-2.webp&imgrefurl=https%3A%2F%2Fwww.hebergementwebs.com%2F%25E6%2595%2599%25E7%25A8%258B-power-bi%2F%25E5%258F%258C%25E7%2594%25B5%25E6%25BA%2590%25E6%259E%25B6%25E6%259E%2584&tbnid=v3x6I0n5_ThwnM&vet=12ahUKEwijj7zJz-_yAhXtL1kFHYe2DBcQMygAegQIARAY..i&docid=dzwbIsi5v_gaXM&w=360&h=178&itg=1&q=office%20equipment&hl=en&ved=2ahUKEwijj7zJz-_yAhXtL1kFHYe2DBcQMygAegQIARAY)
+[PowerBI Arch.](https://www.hebergementwebs.com/image/fe/resize-fe1728dbde52eb2a41a00f2a6c0eab7d.webp/power-bi---%E6%9E%B6%E6%9E%84-2.webp)
 
 * **Power BI Desktop** − This is used to create reports and data visualizations on the dataset.
 * **Power BI Gateway** − You can use Power BI on-premises gateway to keep your data fresh by connecting to your on-premises data sources without the need to move the data. It allows you to query large datasets and benefit from the existing investments.
 * **Power BI Mobile Apps** − Using Power BI mobile apps, you can stay connected to their data from anywhere. Power BI apps are available for Windows, iOS, and Android platform.
 * **Power BI Service** − This is a cloud service and is used to publish Power BI reports and data visualizations.
 
-![Power BI Arch. break down](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F23%2F79%2F4c%2F23794ccbe31ce963706f8820f0e6d04d.png&imgrefurl=https%3A%2F%2Fin.pinterest.com%2Fpin%2F624663410802769177%2F&tbnid=h8OxouMlqfh9vM&vet=12ahUKEwjLzo32z-_yAhV8GFkFHQk7A3QQMygAegQIARB9..i&docid=9fqoA_I-onwMuM&w=1024&h=380&itg=1&q=power%20bi%20architecture%20diagram&hl=en&ved=2ahUKEwjLzo32z-_yAhV8GFkFHQk7A3QQMygAegQIARB9)
+![Power BI Arch. break down](https://i.pinimg.com/originals/23/79/4c/23794ccbe31ce963706f8820f0e6d04d.png)
 
 ### **1. Data Integration**
 * Import data from different kinds of data sources in different formats. 
@@ -72,7 +72,8 @@
   * **Others**: Python script, R script, Web, Spark, Hadoop File (HDFS), ODBC, OLE DB, Active Directory, etc.
 
 ## Work Flow in Power BI
-![Process Flow of PowerBI](https://www.google.com/imgres?imgurl=https%3A%2F%2Fd2h0cx97tjks2p.cloudfront.net%2Fblogs%2Fwp-content%2Fuploads%2Fsites%2F2%2F2018%2F07%2FProcess-Flow-of-Power-BI.png&imgrefurl=http%3A%2F%2Finduced.info%2F%3Fs%3DTips%2Bfor%2BMobile%2BFriendly%2BReport%2BDevelopment%2Bwith%2BPower%2BBI&tbnid=YIrshaAVHyQyPM&vet=12ahUKEwjq_PbH0e_yAhU0VDUKHQv1AnYQMygAegQIARAY..i&docid=yoV2ujXRFd-dMM&w=5222&h=2539&itg=1&q=power%20bi%20basics&hl=en&ved=2ahUKEwjq_PbH0e_yAhU0VDUKHQv1AnYQMygAegQIARAY)
+![Process Flow of PowerBI](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2018/07/Process-Flow-of-Power-BI.png)
+
 * Connecting to data sources in Power BI Desktop and building a report
 * Publish that report from Power BI Desktop to the Power BI service
 * Share it so business users in the Power BI service and on mobile devices can view and interact with the report
