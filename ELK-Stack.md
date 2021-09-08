@@ -36,3 +36,5 @@
 Helpful Links
 * [https://www.instaclustr.com/elk-stack/](https://www.instaclustr.com/elk-stack/) (short summary)
 * [https://logz.io/learn/complete-guide-elk-stack/](https://logz.io/learn/complete-guide-elk-stack/) (longer explanation)
+
+## Beats Deeper Dive
