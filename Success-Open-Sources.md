@@ -1,3 +1,4 @@
+`Wu, Lydia; 2021-09-08 Wednesday`
 `Alloway, Hunter; 2021-09-02 Thursday`
 
 # Vision
