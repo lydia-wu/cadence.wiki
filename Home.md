@@ -1,7 +1,7 @@
 # Welcome to the _CADENCE_ wiki!
 
 ## Please place your "deep dives" on separate pages here 
-copy-paste the wordx./googleDoc pages you've generated, and we'll use this Wiki as a reference.
+copy-paste the wordx./googleDoc pages you've generated, and we'll use this Wiki as a reference and bottom line source of learning.
 
 ## Formatting:
 Naming convention: Topic Name with Spaces (i.e. ELK Stack)  
