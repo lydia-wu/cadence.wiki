@@ -9,19 +9,19 @@
 > ; we can rotate these assignments throughout the semester if _any_ teammates are unhappy with their current assigned functions)—
 
 <details><summary>Click to expand: Interim Report Checklist</summary>
-* Technical Summary file submitted
-* Presentation file submitted
-* MS Project file submitted
-* All meeting minutes files submitted. Quantity = ___________
-* Report provides status of progress, setbacks, and other project related events that took place
-* Short-term objectives defined by stakeholders met
-* Technical Summary template used to write Technical Summary
-* Meeting minutes highlight meeting objectives, discussions, conclusions, and to-do items
-* Meeting Minutes template used during all project meetings
-* Interim Report delivered on time via Canvas by 12:10pm
-* Oral presentation delivered on time
-* Presentation template utilized
-* All members in attendance. Missing Members: _____________
+* * Technical Summary file submitted
+* * Presentation file submitted
+* * MS Project file submitted
+* * All meeting minutes files submitted. Quantity = ___________
+* * Report provides status of progress, setbacks, and other project related events that took place
+* * Short-term objectives defined by stakeholders met
+* * Technical Summary template used to write Technical Summary
+* * Meeting minutes highlight meeting objectives, discussions, conclusions, and to-do items
+* * Meeting Minutes template used during all project meetings
+* * Interim Report delivered on time via Canvas by 12:10pm
+* * Oral presentation delivered on time
+* * Presentation template utilized
+* * All members in attendance. Missing Members: _____________
 </details>
 
 **Interim Report Contents**
