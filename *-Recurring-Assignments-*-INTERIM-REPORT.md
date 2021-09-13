@@ -9,9 +9,9 @@
 > ; we can rotate these assignments throughout the semester if _any_ teammates are unhappy with their current assigned functions)—
 
 <details><summary>Click to expand: Interim Report Checklist</summary>
-* * Technical Summary file submitted
-* * Presentation file submitted
-* * MS Project file submitted
+* Technical Summary file submitted  
+* Presentation file submitted  
+* MS Project file submitted  
 * * All meeting minutes files submitted. Quantity = ___________
 * * Report provides status of progress, setbacks, and other project related events that took place
 * * Short-term objectives defined by stakeholders met
