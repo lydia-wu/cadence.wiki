@@ -31,9 +31,10 @@ Follow the following requirement checklist to ensure that we have the right qual
 The requirements field identifies the practicality and the necessity for an aspect of a product, say: monitoring of a product's heartbeat through SMS-communication. Although this would be a cool way to identify what went wrong with the product and what aspects were functioning properly, it is not cost-effective or even necessary.
 
 The cost of the requirement should be measured as well as the need to define stringent criteria i.e. Does this aspect about the project require an exact measurement or is there room for error?
-|    ID       | |       Name   |  | Description  | | Rationale     |   | Originator   |  |   Priority  |
-| ----------- | |--------------|  | ------------ | | ------------- |   | ------------ |  |-------------|
-| Content Cell| | Content Cell |  |Content Cell  | | Content Cell  |   | Content Cell |  | Content Cell|
+|    ID       |       Name    |  Description  | Rationale      | Originator  |   Priority  |
+| ----------- |-------------- | ------------ | ------------- | ------------ |-------------|
+| Content Cell | Content Cell  |Content Cell  | Content Cell   | Content Cell | Content Cell|
+
 
 
 
