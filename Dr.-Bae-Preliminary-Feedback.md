@@ -1,4 +1,4 @@
-Huntere Alloway 09/17/2021
+Hunter Alloway 09/17/2021
 
 * The client requirements are the one's that we must nail down, because if we have to modify them later, this will impact the system requirements. 
 * Clearly state the solution data set input/output and what the intentions of each requirement are. Prognostic testing for example is a main objective and all the system requirements should be able to trace back to this requirement, meaning one system requirement can satisfy multiple stakeholder requirements
