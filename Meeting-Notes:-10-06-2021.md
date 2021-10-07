@@ -1,5 +1,5 @@
 # Meeting Notes: 10/06/2021
-
+Revised 10/07/2021-Alloway,Hunter
 ### Client Topics:
 Do we feel the need to bring the requirements to a physical hardware component?
 Will it be possible to “shunt” data in ELK Stack from PowerBI and classify two timestamp classes: Daste Submitted & Date Created?
